@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portofolio – Frontend Developer, Lulusan SMK RPL</title>
+  <meta name="description" content="Portofolio frontend developer lulusan SMK As-Syafi'iyah jurusan Rekayasa Perangkat Lunak: proyek, keahlian, pendidikan, dan kontak.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="atas">
+  <a class="lewati" href="#utama">Lewati ke konten</a>
+
+  <header class="atas">
+    <a class="logo" href="#atas">Portofolio</a>
+    <nav aria-label="Navigasi utama">
+      <ul>
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#proyek">Proyek</a></li>
+        <li><a href="#keahlian">Keahlian</a></li>
+        <li><a href="#pendidikan">Pendidikan</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="utama">
+    <div class="hero">
+      <!-- Jaring laba-laba buatan sendiri dari garis SVG -->
+      <svg class="jaring" viewBox="0 0 400 400" aria-hidden="true">
+        <defs>
+          <path id="cincin" d="M100 0 Q84 13.3 95.1 30.9 Q75.7 38.6 80.9 58.8 Q60.1 60.1 58.8 80.9 Q38.6 75.7 30.9 95.1 Q13.3 84 0 100" vector-effect="non-scaling-stroke"/>
+        </defs>
+        <g class="jari">
+          <line pathLength="1" class="jari" x1="0" y1="0" x2="400" y2="0"/>
+          <line pathLength="1" class="jari" x1="0" y1="0" x2="380.4" y2="123.6"/>
+          <line pathLength="1" class="jari" x1="0" y1="0" x2="323.6" y2="235.1"/>
+          <line pathLength="1" class="jari" x1="0" y1="0" x2="235.1" y2="323.6"/>
+          <line pathLength="1" class="jari" x1="0" y1="0" x2="123.6" y2="380.4"/>
+          <line pathLength="1" class="jari" x1="0" y1="0" x2="0" y2="400"/>
+        </g>
+        <g class="cincin">
+          <use href="#cincin" transform="scale(0.8)"/>
+          <use href="#cincin" transform="scale(1.6)"/>
+          <use href="#cincin" transform="scale(2.4)"/>
+          <use href="#cincin" transform="scale(3.2)"/>
+        </g>
+      </svg>
+
+      <div class="hero-isi">
+        <h1>Lulusan RPL yang siap merangkai tampilan web.</h1>
+        <p>MUHAMMAD ADITYA HASAN, lulusan SMK As-Syafi'iyah jurusan Rekayasa Perangkat Lunak. Saya fokus di frontend: mengubah desain menjadi halaman yang rapi, responsif, dan nyaman dipakai.</p>
+        <a class="tombol" href="#proyek">Lihat proyek saya</a>
+      </div>
+    </div>
+
+    <section id="tentang" aria-labelledby="judul-tentang">
+      <div class="lebar">
+        <h2 id="judul-tentang">Tentang saya</h2>
+
+        <!-- FOTO PROFIL: simpan foto di folder images/ dengan nama foto-profil.jpg (atau ubah nama di src di bawah).
+             Selama file foto belum ada, penanda kosong yang tampil. -->
+        <figure class="foto">
+          <div class="bingkai">
+            <div class="penanda" aria-hidden="true">
+              <svg viewBox="0 0 100 100"><circle cx="50" cy="34" r="18"/><path d="M12 100c0-24 16-38 38-38s38 14 38 38z"/></svg>
+              <span>Taruh foto Anda di sini</span>
+            </div>
+            <img src="adit.png" alt="Foto MUHAMMAD ADITYA HASAN" width="600" height="750" onerror="this.remove()">
+          </div>
+          <figcaption>MUHAMMAD ADITYA HASAN</figcaption>
+        </figure>
+
+        <div class="teks">
+          <p>Saya MUHAMMAD ADITYA HASAN, lulusan SMK As-Syafi'iyah jurusan Rekayasa Perangkat Lunak (RPL) tahun 2027. Di sekolah saya belajar logika pemrograman, basis data, dan pengembangan web, lalu memilih frontend sebagai bidang utama.</p>
+          <p>Saya suka mengerjakan hal yang langsung terlihat hasilnya: tata letak, warna, dan interaksi. Saya ingin terus belajar sambil mengerjakan proyek nyata bersama tim.</p>
+          <div class="kotak-narasi">
+            <p>Terbuka untuk magang, kerja penuh waktu, dan proyek lepas sebagai frontend developer.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="proyek" aria-labelledby="judul-proyek">
+      <div class="lebar">
+        <h2 id="judul-proyek">Proyek Yang Sudah Dikerjakan</h2>
+        <div class="halaman">
+          <article class="panel">
+            <span class="tahun">Proyek sekolah</span>
+            <h3>Website Ujian Sekolah</h3>
+            <p>Situs ujian sekolah dengan halaman dashboard, bank soal, dan hasil ujian, serta ada sistem untuk siswa yg keluar web bisa terkena kick otomatis. Tata letaknya menyesuaikan layar ponsel dan komputer.</p>
+            <p class="alat">HTML, CSS, PHP, MySQL</p>
+            <a href="#">Lihat proyek</a>
+          </article>
+          <article class="panel">
+            <span class="tahun">2026</span>
+            <h3>Landing Page UMKM</h3>
+            <p>Halaman promosi untuk usaha kecil dengan tombol pesan lewat WhatsApp dan tampilan yang ringan dimuat di ponsel.</p>
+            <p class="alat">HTML, CSS, JavaScript</p>
+            <a href="#">Lihat proyek</a>
+          </article>
+          <article class="panel">
+            <span class="tahun">Latihan</span>
+            <h3>Membuat Poster</h3>
+            <p>Latihan membuat poster untuk kegiatan sekolah dengan menggunakan desain yang menarik dan informasi yang jelas.</p>
+            <p class="alat">Canva, Alight Motion</p>
+            <a href="#">Lihat proyek</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="keahlian" aria-labelledby="judul-keahlian">
+      <div class="lebar">
+        <h2 id="judul-keahlian">Keahlian</h2>
+        <dl class="kekuatan">
+          <div>
+            <dt>Frontend</dt>
+            <dd>HTML5, CSS3, desain responsif</dd>
+          </div>
+          <div>
+            <dt>Alat</dt>
+            <dd>Git dan GitHub, VS Code</dd>
+          </div>
+          <div>
+            <dt>Dasar RPL</dt>
+            <dd>Logika pemrograman, basis data MySQL, PHP dasar</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="pendidikan" aria-labelledby="judul-pendidikan">
+      <div class="lebar">
+        <h2 id="judul-pendidikan">Pendidikan dan pengalaman</h2>
+        <dl class="kekuatan">
+          <div>
+            <dt>Pendidikan</dt>
+            <dd>SMK As-Syafi'iyah, jurusan Rekayasa Perangkat Lunak, 2024 sampai 2027</dd>
+          </div>
+          <div>
+            <dt>Praktik kerja</dt>
+            <dd>PKL di PT.ALFATIH CYBER SOLUTION sebagai Visual Designer, Selama 3 bulan. Saya selama PKL mempelajari desain grafis dan penggunaan alat-alat desain.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="kontak" aria-labelledby="judul-kontak">
+      <div class="lebar">
+        <h2 id="judul-kontak">Mari berkolaborasi.</h2>
+        <p>Mencari anggota tim frontend untuk magang, kerja, atau proyek? Kirim pesan dan saya akan membalas secepatnya.</p>
+
+        <form class="formulir" id="form-kontak" novalidate>
+          <label for="nama">Nama</label>
+          <input type="text" id="nama" name="nama" autocomplete="name" required>
+
+          <label for="surel">Email</label>
+          <input type="email" id="surel" name="email" autocomplete="email" required>
+
+          <label for="pesan">Pesan</label>
+          <textarea id="pesan" name="pesan" required></textarea>
+
+          <!-- Kolom jebakan untuk bot: manusia tidak melihatnya -->
+          <div class="jebakan" aria-hidden="true">
+            <label for="situs">Jangan diisi</label>
+            <input type="text" id="situs" name="_honey" tabindex="-1" autocomplete="off">
+          </div>
+
+          <button class="tombol" type="submit" id="tombol-kirim">Kirim pesan</button>
+          <p class="status-kirim" id="status-kirim" role="status" aria-live="polite"></p>
+        </form>
+
+        <p class="alternatif">Lebih suka surel langsung? <a id="tautan-surel" href="mailto:kielstecustecu@gmail.com">kielstecustecu@gmail.com</a></p>
+
+        <ul class="sosial">
+          <li><a href="#">Discord</a></li>
+          <li><a href="#">Telegram</a></li>
+          <li><a href="#">Instagram</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 AditStacy</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
